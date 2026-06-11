@@ -1,0 +1,8 @@
+venv-aemet/
+__pycache__/
+*.pyc
+spain.geojson
+dashboard.html
+nohup.out
+mongo-data*/
+minio-data/
