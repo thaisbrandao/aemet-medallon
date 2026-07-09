@@ -6,3 +6,6 @@ dashboard.html
 nohup.out
 mongo-data*/
 minio-data/
+*.swp
+*.save
+__pycache__/
